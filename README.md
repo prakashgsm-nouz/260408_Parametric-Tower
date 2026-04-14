@@ -4,10 +4,10 @@ A browser-based, parametric 3D tower generator built using React, Three.js (`@re
 
 ### Features
 - **Dynamic 3D Generation**: Instantly re-renders the 3D tower based on user input.
-- **Parametric Controls**: Configure floor count, floor height, scaling factor, and twist angle.
-- **Gradient Coloring**: Procedurally blends a base color to a top color across the height of the tower.
-- **Premium User Interface**: Smooth floating panels and dark mode aesthetics.
-- **Lighting and Shadows**: Implements contact shadows and environment presets for a polished look.
+- **Parametric Engine & Morphology**: Configure floor count, slab thickness, and dynamic structural morphing using mathematical easing (Ease-In, Ease-Out, etc).
+- **Facade Panelisation**: Dynamically weaves a transparent glass envelope constrained by parametrically generated architectural mullion framing.
+- **Gradient Coloring**: Procedurally blends a base color to a top color across the height of the floor slabs.
+- **Immersive UI**: Grouped side-panel controls built with Leva alongside high-end material rendering and contact shadows.
 
 ### Getting Started
 
@@ -28,8 +28,7 @@ A browser-based, parametric 3D tower generator built using React, Three.js (`@re
 - **Right Click + Drag**: Pan the camera.
 - **Scroll Wheel**: Zoom in and out.
 - **Leva Panel (Top Right)**:
-  - `floorCount`: Adjust the number of floors.
-  - `floorHeight`: Set the vertical height of each individual floor.
-  - `scaleFactor`: Determine how each subsequent floor scales relative to the one below it.
-  - `twistAngle`: Rotate each subsequent floor by exactly this angle.
-  - `baseColor` / `topColor`: Pick the endpoints for the vertical color gradient.
+  - **Base Configuration**: Adjust Floor Count, Floor Height, Slab Thickness, and Edge Count (triangular, square, or circular base shapes).
+  - **Facade Panelisation**: Control U/V grid density for glass subdivisions and structural mullion profile dimensions.
+  - **Transform (Twist & Scale)**: Dictate the rotation and structural size mapped non-linearly across the tower via easing drop-downs.
+  - **Aesthetics**: Colorize the glass frames, building floors, and mullion accents visually seamlessly.
